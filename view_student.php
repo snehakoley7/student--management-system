@@ -6,6 +6,12 @@
   <title>Student Management System</title>
    <link rel="stylesheet" href="style.css">
 </head>
+  <body>
+  <form method="POST" action="search.php">
+    <input type="text" name="search">
+   <button type="submit" name ="submit">Search</button>
+</form>
+</body>
 </html>
 <?php
 session_start();
